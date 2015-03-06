@@ -1,1 +1,2 @@
-Welcome to the Mapa-v2 wiki![Empenar coche](http://www.hola.com)
+Welcome to the Mapa-v2 wiki!
+* Para mas informacion tienes que ir a la 
